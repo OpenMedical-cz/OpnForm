@@ -38,6 +38,7 @@ Instructions for AI coding agents working in this repository.
 - If frontend code changed, run `npm run lint` (in `client/`) and relevant tests.
 - If backend code changed, run relevant `php artisan test --filter=...` and broaden only if needed.
 - Report what was run and what could not be run.
+- Tests follow [`TESTING.md`](../../TESTING.md) in the open-medical workspace root: what to test, what not to test, and when a test may be deleted.
 
 ## Codex Worktrees
 
